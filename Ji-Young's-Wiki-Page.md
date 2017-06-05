@@ -1,4 +1,5 @@
-# Welcome to the NSC2017_hcvlab wiki!
+## 05/30/2017 - 05/31/2017
+[x] Write what we found from the data as an analysis report
 
 ## 05/26/2017
 We added new columns: `English.speaker`, `car`, `level.of.num.of.ppl`, and `Northampton` using R. `English.speaker` categorizes the data into English speaker or not (TRUE/FALSE) using `language.spoken.at.home`. `car` categorizes the data into people driving a car or not (TRUE/FALSE). `level.of.num.of.ppl` uses the total average of number of people who came that day to compare `num.of.people.that.day` per date (Less/Average/Above). `Northampton` categorizes the data into living in Northampton or not, using `town....Temp..means.homeless.` (TRUE/FALSE). We tried to create some kind of visualization using `English.speaker`, and `Northampton`. We tried both stacked bar chart and the side-by-side bar chart using ggplot in R. We could clearly see that there is a significant number of English speakers, both in Northampton population and outside of Northampton population. We tried to add percentage labels to the stacked bar chart, but we had trouble with it with having count in the y-axis in R. 
