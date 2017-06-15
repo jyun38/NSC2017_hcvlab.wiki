@@ -1,3 +1,6 @@
+## 06/14
+We created a graph on tableau with `days of month` on the x-axis and `hours of day` on the y-axis. It was a scatterplot, but the circles had the darkness of color according to `waiting_time`, which was the difference between the arrival time and the intake time. We went to visit the survival center and generally, it was similar to what I had thought it would be like, but we were able to get some more detailed information about the process. After we came back, we wanted to create a timeline that had the arrival time, intake time, and check out time, but it was difficult both on R and Tableau. We were trying to use a library called timevis on R, but it was hard to have three different timestamps show up on one timeline. With Tableau, with three different variables, it would show on three different dimensions, but we wanted it to be combined into one. We ended up creating a graph with a different waiting time, one going from arrival time to checkout time and intake time to checkout time. 
+
 ## 05/30/2017 - 05/31/2017
 - [x] Write what we found from the data as an analysis report
 
