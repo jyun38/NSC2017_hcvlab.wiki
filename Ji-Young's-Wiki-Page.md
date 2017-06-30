@@ -1,3 +1,13 @@
+## 06/29
+- [x] Make a subset of `NSC_MayDataUpdated(before:after).csv` to include only `id`, `date`, `weekday`, `time.arrived`, `intake.time`, `check_out_time`, `total.minutes.`, and `before.after_opentime` (file: `ppl_time_range.csv`)
+- [x] Divide the table into two:
+   * `weekday` is 1, 3, 5 (M/W/F) (file: `ppl_time_MWF.csv`)
+   * `weekday` is 2, 4 (T/TH) (file: `ppl_time_TTH.csv`)
+- [x] Write a java program to read the input csv file and output another csv file that states how many people were in the building every minute when the survival center is open (done with Yue)
+- [x] Compute the average of the output value since it represents the number of people at that minute including all of the dates. 
+   * For MWF, divide by 11
+   * For TTH, divide by 7
+
 ## 06/28
 - [x] Calculate the average arrival_intake, average intake_checkout, and average total times, having the people who came the same amount of time before or after the opening time as one group. (`avg.arrival_intake`, `avg.intake_checkout`, `avg.total.time`)
 
