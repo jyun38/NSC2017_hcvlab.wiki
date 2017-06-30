@@ -1,3 +1,8 @@
+## 06/30
+- [x] Use the code from computing the number of people in the building to compute the number of people waiting to check in (`ppl_time_MWF_wait_check_in.csv` and `ppl_time_TTH_wait_check_in.csv`) and the number of people waiting to get food (`ppl_time_MWF_wait_food_computed.csv` and `ppl_time_TTH_wait_food_computed.csv`)
+- [x] Use R to join the three different times (`ppl_time_combined_MWF.csv` and `ppl_time_combined_TTH.csv`)
+- [x] Use Tableau to create a graph that compares the different times by minute
+
 ## 06/29
 - [x] Make a subset of `NSC_MayDataUpdated(before:after).csv` to include only `id`, `date`, `weekday`, `time.arrived`, `intake.time`, `check_out_time`, `total.minutes.`, and `before.after_opentime` (file: `ppl_time_range.csv`)
 - [x] Divide the table into two:
