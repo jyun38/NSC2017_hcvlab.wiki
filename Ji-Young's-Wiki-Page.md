@@ -5,8 +5,10 @@
    * `weekday` is 2, 4 (T/TH) (file: `ppl_time_TTH.csv`)
 - [x] Write a java program to read the input csv file and output another csv file that states how many people were in the building every minute when the survival center is open (done with Yue)
 - [x] Compute the average of the output value since it represents the number of people at that minute including all of the dates. 
-   * For MWF, divide by 11
-   * For TTH, divide by 7
+   * For MWF, divide by 11 (output file: `time_range_MWF_computed.csv`)
+   * For TTH, divide by 7 (output file: `time_range_TTH_computed.csv`)
+
+_When we got the file, we made it by only having the column with the number of people at every minute, so we had to add the time column and the average column._ 
 
 ## 06/28
 - [x] Calculate the average arrival_intake, average intake_checkout, and average total times, having the people who came the same amount of time before or after the opening time as one group. (`avg.arrival_intake`, `avg.intake_checkout`, `avg.total.time`)
