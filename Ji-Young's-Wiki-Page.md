@@ -1,3 +1,10 @@
+## 07/05
+- [x] Create a stacked bar chart that demonstrates the number of people waiting to check in or to get food using Tableau
+- [x] Write a Java program that will calculate the average waiting time in that specific minute
+- [x] Use the output files to create a csv file depending on the day (MWF/TTH) combining waiting time to check in and get food
+- [x] Use the two combined files to create a stacked bar chart, one for MWF and another for TTH
+- [x] Combine it with the other stacked bar chart containing information on the number of people waiting at that minute 
+
 ## 06/30
 - [x] Use the code from computing the number of people in the building to compute the number of people waiting to check in (`ppl_time_MWF_wait_check_in.csv` and `ppl_time_TTH_wait_check_in.csv`) and the number of people waiting to get food (`ppl_time_MWF_wait_food_computed.csv` and `ppl_time_TTH_wait_food_computed.csv`)
 - [x] Use R to join the three different times (`ppl_time_combined_MWF.csv` and `ppl_time_combined_TTH.csv`)
